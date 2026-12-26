@@ -1,5 +1,5 @@
+2
+d17fc497ff7f9be8443d54288ec408eec476cb2ac862b3d06f4d04146789b31e
 1
-d905616e3480dbefed93e68bb21f628538bef6d406586f5902e74d403c33c95d
-1
-f4d65974aa3d0019a67cd55b49b9198924a52684f6ff71eb2c23c109d59022c5
-Primeira versão
+2e96466963bb4c6e8d893d9fa3d34c26bcbfb80c70c59a01ec36c3e9e4f6db39
+Mapa no alto à direita, analógico no canto e câmera que gira ao arrastar o dedo do lado direito.
