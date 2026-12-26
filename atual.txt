@@ -1,5 +1,5 @@
-4
-a31c72afd015502d4cde1d0c7611083dd7f27181eb9ad398c7d2048eff56b078
+5
+04e410f21879998c1573cf49afb5ebcf0a7450dd74133b33c33b08e50a24b984
 1
-fd80656aee6b7027d07d80367e6b74c93e9bb5b75f30b1f6962e4e3fa3755ce6
-A Fúria agora volta em 26 segundos.
+a4853d3db323ceb32e031ef08341cb25bb11c3faa0613fb2b05128e67b73c46f
+Fogo mais forte, curva e câmera mais rápidas e ré melhorada.
