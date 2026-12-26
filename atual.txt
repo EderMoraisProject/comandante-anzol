@@ -1,5 +1,5 @@
-3
-4452994fb211c511ae1d14c50c933be11af6ad843f81fb7b32481e0d4f3ef1fd
+4
+a31c72afd015502d4cde1d0c7611083dd7f27181eb9ad398c7d2048eff56b078
 1
-2d19004bfe06c08da8893d35e28f35bc6633ccafdc7a2184b9fd625551dfabcd
-Som corrigido para fones sem fio: o jogo religa o som sozinho quando o fone conecta.
+fd80656aee6b7027d07d80367e6b74c93e9bb5b75f30b1f6962e4e3fa3755ce6
+A Fúria agora volta em 26 segundos.
