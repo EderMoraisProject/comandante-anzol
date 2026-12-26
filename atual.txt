@@ -1,5 +1,5 @@
-2
-d17fc497ff7f9be8443d54288ec408eec476cb2ac862b3d06f4d04146789b31e
+3
+4452994fb211c511ae1d14c50c933be11af6ad843f81fb7b32481e0d4f3ef1fd
 1
-2e96466963bb4c6e8d893d9fa3d34c26bcbfb80c70c59a01ec36c3e9e4f6db39
-Mapa no alto à direita, analógico no canto e câmera que gira ao arrastar o dedo do lado direito.
+2d19004bfe06c08da8893d35e28f35bc6633ccafdc7a2184b9fd625551dfabcd
+Som corrigido para fones sem fio: o jogo religa o som sozinho quando o fone conecta.
